@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+
+	
+	<!-- Start hero -->
+		{% include 'template_parts/_hero.html' %}
+	<!-- End hero -->
+	
+	<!-- Start About -->
+		{% include 'template_parts/_about.html' %}
+	<!-- End About -->
+	
+	<!-- Start QT -->
+		{% include 'template_parts/_qt.html' %}
+	<!-- End QT -->
+    <div class="about-section-box">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6 col-md-6 col-sm-12">
+					<img src="{{food.photo.url}}" alt="" class="img-fluid">
+				</div>
+				<div class="col-lg-6 col-md-6 col-sm-12 text-center">
+					<div class="inner-column">
+						<h1><span> {{food.name}}</span></h1>
+						<p>{{food.description}}</p>
+						<h4>Price:{{food.price}}$ | Rate:{{food.rate}}</h4>
+						<a class="btn btn-lg btn-circle btn-outline-new-white" href="{% url 'book:book' %}">Reservation</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+{% endblock content %}
+    
