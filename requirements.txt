@@ -1,0 +1,14 @@
+# Django Framework
+Django==5.2.5
+
+# Image Processing
+Pillow==10.1.0
+
+# SQL Formatting
+sqlparse==0.4.4
+
+# ASGI Server (for production)
+asgiref==3.7.2
+
+# Python Timezone Support
+tzdata==2023.3
